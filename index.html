@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-key="site-title">PrivateConsulting</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <a href="#" class="logo" data-key="site-title">PrivateConsulting</a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#hero" data-key="nav-home">Home</a></li>
+                    <li><a href="#process" data-key="nav-process">Our Process</a></li>
+                    <li><a href="#example" data-key="nav-study">Case Study</a></li>
+                    <li><a href="#pricing" data-key="nav-pricing">Pricing</a></li>
+                    <li><a href="#clients" data-key="nav-clients">Clients</a></li>
+                    <!-- Language Switcher -->
+                    <li><a href="#" class="btn" id="lang-switcher"><span>العربية</span></a></li>
+                </ul>
+            </nav>
+            <button class="mobile-nav-toggle" aria-controls="main-nav" aria-expanded="false">
+                <span class="sr-only" data-key="nav-menu-toggle">Menu</span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-content">
+                <h1 data-key="hero-title">Unlock the Power of Your Data</h1>
+                <p data-key="hero-subtitle">We transform complex data into clear, actionable insights that drive business growth. Premium analysis, tailored for you.</p>
+                <div class="hero-buttons">
+                    <a href="#pricing" class="btn btn-primary"><span data-key="hero-btn-plans">View Our Plans</span></a>
+                    <a href="#example" class="btn btn-secondary"><span data-key="hero-btn-work">See Our Work</span></a>
+                </div>
+            </div>
+        </section>
+
+        <section id="process">
+    <div class="container">
+        <div class="section-header">
+            <h2 data-key="process-title">Our Four-Step Process</h2>
+            <p data-key="process-subtitle">A proven methodology for delivering accurate and impactful results, every time.</p>
+        </div>
+        <div class="process-timeline">
+            <!-- Step 1: Collection -->
+            <div class="step-card animate-on-scroll">
+                <div class="step-icon">
+                    <i class="fas fa-search-plus"></i> <!-- Changed from a number to an icon -->
+                </div>
+                <h3 data-key="process-step1-title">Collection</h3>
+                <p data-key="process-step1-desc">We gather relevant data from various sources to build a comprehensive dataset.</p>
+            </div>
+            <!-- Step 2: Processing -->
+            <div class="step-card animate-on-scroll">
+                <div class="step-icon">
+                    <i class="fas fa-cogs"></i> <!-- Changed from a number to an icon -->
+                </div>
+                <h3 data-key="process-step2-title">Processing</h3>
+                <p data-key="process-step2-desc">The raw data is cleaned, structured, and prepared for analysis.</p>
+            </div>
+            <!-- Step 3: Analysis -->
+            <div class="step-card animate-on-scroll">
+                <div class="step-icon">
+                    <i class="fas fa-lightbulb"></i> <!-- Changed from a number to an icon -->
+                </div>
+                <h3 data-key="process-step3-title">Analysis</h3>
+                <p data-key="process-step3-desc">Using advanced techniques, we uncover patterns, trends, and key insights.</p>
+            </div>
+            <!-- Step 4: Reporting -->
+            <div class="step-card animate-on-scroll">
+                <div class="step-icon">
+                    <i class="fas fa-chart-line"></i> <!-- Changed from a number to an icon -->
+                </div>
+                <h3 data-key="process-step4-title">Reporting</h3>
+                <p data-key="process-step4-desc">Insights are visualized and presented in a clear, actionable report.</p>
+            </div>
+        </div>
+    </div>
+        </section>
+
+        <!-- START: Replace this entire section in your index.html -->
+<section id="example">
+    <div class="container">
+        <div class="example-grid">
+            <!-- Left Side: The new animated visual -->
+            <div class="example-visual">
+                <div class="chart-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span class="chart-title">Client Conversion Rate</span>
+                </div>
+                <div class="chart-body">
+                    <!-- Fake Bar Chart -->
+                    <div class="bar-chart">
+                        <div class="bar" style="height: 40%;"></div>
+                        <div class="bar" style="height: 60%;"></div>
+                        <div class="bar" style="height: 50%;"></div>
+                        <div class="bar" style="height: 75%;"></div>
+                        <div class="bar" style="height: 90%;"></div>
+                    </div>
+                    <!-- Fake Line Chart -->
+                    <svg class="line-chart" viewBox="0 0 100 50">
+                        <path d="M 5 40 Q 25 10, 45 25 T 85 15" fill="none" stroke-width="2"></path>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Right Side: Text Content -->
+            <div class="example-text">
+                <div class="section-header">
+                    <h2 data-key="example-title">From Raw Data to Real Strategy</h2>
+                    <p data-key="example-subtitle">See how we helped a leading e-commerce client increase their conversion rate by 25%.</p>
+                </div>
+                <ul>
+                    <li data-key="example-li1"><i class="fas fa-check-circle"></i><span>Identified key drop-off points in the user journey.</span></li>
+                    <li data-key="example-li2"><i class="fas fa-check-circle"></i><span>Optimized product recommendations with machine learning.</span></li>
+                    <li data-key="example-li3"><i class="fas fa-check-circle"></i><span>Delivered a dynamic dashboard for real-time monitoring.</span></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- END: Replacement section -->
+
+
+        <section id="pricing">
+            <div class="container">
+                <div class="section-header">
+                    <h2 data-key="pricing-title">Flexible Plans for Every Need</h2>
+                    <p data-key="pricing-subtitle">Choose the plan that aligns with your business goals. All plans are fully customizable.</p>
+                </div>
+                <div class="pricing-grid">
+                    <div class="pricing-card">
+                        <h3 data-key="plan-starter-title">Starter</h3>
+                        <div class="price">$999 <span data-key="plan-per-month">/ month</span></div>
+                        <ul>
+                            <li data-key="plan-starter-feat1">Monthly Performance Report</li>
+                            <li data-key="plan-starter-feat2">Competitor Analysis</li>
+                            <li data-key="plan-starter-feat3">Dashboard Access</li>
+                            <li data-key="plan-starter-feat4">Email Support</li>
+                        </ul>
+                        <a href="#" class="btn"><span data-key="plan-btn">Choose Plan</span></a>
+                    </div>
+                    <div class="pricing-card popular">
+                        <div class="popular-badge" data-key="plan-popular">Most Popular</div>
+                        <h3 data-key="plan-pro-title">Professional</h3>
+                        <div class="price">$2,499 <span data-key="plan-per-month">/ month</span></div>
+                        <ul>
+                            <li data-key="plan-pro-feat1">Weekly Insight Reports</li>
+                            <li data-key="plan-pro-feat2">Advanced Competitor Analysis</li>
+                            <li data-key="plan-pro-feat3">Custom Interactive Dashboards</li>
+                            <li data-key="plan-pro-feat4">Dedicated Analyst Support</li>
+                        </ul>
+                        <a href="#" class="btn"><span data-key="plan-btn">Choose Plan</span></a>
+                    </div>
+                    <div class="pricing-card">
+                        <h3 data-key="plan-ent-title">Enterprise</h3>
+                        <div class="price" data-key="plan-ent-price">Custom</div>
+                        <ul>
+                            <li data-key="plan-ent-feat1">Bespoke Analysis & ML Models</li>
+                            <li data-key="plan-ent-feat2">Full API Integration</li>
+                            <li data-key="plan-ent-feat3">On-site Training & Workshops</li>
+                            <li data-key="plan-ent-feat4">24/7 Priority Support</li>
+                        </ul>
+                        <a href="#" class="btn"><span data-key="plan-btn-contact">Contact Us</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="clients">
+            <div class="container">
+                <div class="section-header">
+                    <h2 data-key="clients-title">Trusted by Industry Leaders</h2>
+                </div>
+                <div class="testimonial-grid">
+                    <div class="testimonial-card">
+                        <p data-key="testimonial1-text">"PrivateConsulting delivered insights that were not just interesting, but fundamentally changed how we approach our marketing. An invaluable partner."</p>
+                        <div class="client-info">
+                            <span class="client-name" data-key="testimonial1-name">Sarah Jenkins</span>
+                            <span class="client-title" data-key="testimonial1-title">CMO, Tech Innovate Inc.</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p data-key="testimonial2-text">"The clarity and depth of their reports are unmatched. We were able to identify and fix inefficiencies we didn't even know we had."</p>
+                        <div class="client-info">
+                            <span class="client-name" data-key="testimonial2-name">Mark Chen</span>
+                            <span class="client-title" data-key="testimonial2-title">COO, Global Logistics Co.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h4 data-key="site-title">PrivateConsulting</h4>
+                    <p data-key="footer-about">Turning your data into a competitive advantage.</p>
+                </div>
+                <div class="footer-links">
+                    <h4 data-key="footer-links-title">Quick Links</h4>
+                    <ul>
+                        <li><a href="#process" data-key="nav-process">Our Process</a></li>
+                        <li><a href="#pricing" data-key="nav-pricing">Pricing</a></li>
+                        <li><a href="#" data-key="footer-privacy">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4 data-key="footer-social-title">Connect With Us</h4>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-key="footer-copyright">© 2025 PrivateConsulting. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" class="fixed-cta-btn">
+        <i class="fas fa-comments"></i>
+        <span data-key="cta-btn">Get In Touch</span>
+    </a>
+
+    <!-- Our new JavaScript file -->
+    <script src="app.js"></script>
+</body>
+</html>
